@@ -74,7 +74,7 @@ export default function Hero() {
           className="flex items-center gap-2 sm:gap-3 flex-shrink-0"
         >
           <span className="h-2 w-2 sm:h-2.5 sm:w-2.5 bg-[#00A896] rounded-full flex-shrink-0"></span>
-          <span>OPEN DAILY • 11 AM – 7 PM</span>
+          <span>OPEN DAILY • 1 PM – 9 PM</span>
         </div>
       ))}
     </div>
@@ -87,7 +87,7 @@ export default function Hero() {
           className="flex items-center gap-2 sm:gap-3 flex-shrink-0"
         >
           <span className="h-2 w-2 sm:h-2.5 sm:w-2.5 bg-[#00A896] rounded-full flex-shrink-0"></span>
-          <span>OPEN DAILY • 11 AM – 7 PM</span>
+          <span>OPEN DAILY • 1 PM – 9 PM</span>
         </div>
       ))}
     </div>
